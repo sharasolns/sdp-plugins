@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- sdp-products: bulk variants (`save_product_variants`), adding options (`add_product_variant_options`), and the current stock control instructions.
+
 ## 0.1.10 - 2026-10-01
 
 - Switch the hosted website connection and skill dependency to Website Manager MCP.
